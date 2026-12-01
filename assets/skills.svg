@@ -1,39 +1,56 @@
-<svg xmlns='http://www.w3.org/2000/svg' width='900' height='506' viewBox='0 0 900 506' font-family='Segoe UI, Arial, sans-serif'>
-<rect width='900' height='506' rx='14' fill='#0d1117' stroke='#2c5364' stroke-opacity='0.6'/>
-<text x='40' y='28' font-size='13' letter-spacing='3' fill='#9db4bd'>SKILL LEVELS  ·  DAILY TOOLS SINCE 2020</text><text x='40' y='46' font-size='12' letter-spacing='3' fill='#F2C811'>BUSINESS INTELLIGENCE</text><text x='40' y='78' font-size='13' fill='#e6edf3'>Power BI</text>
-<rect x='200' y='66' width='520' height='12' rx='6' fill='#0b1a21'/>
-<rect x='200' y='66' width='478' height='12' rx='6' fill='#F2C811' opacity='0.9'>
-<animate attributeName='width' values='0;478;478' keyTimes='0;0.6;1' dur='2.4s' repeatCount='indefinite'/></rect><text x='40' y='108' font-size='13' fill='#e6edf3'>DAX</text>
-<rect x='200' y='96' width='520' height='12' rx='6' fill='#0b1a21'/>
-<rect x='200' y='96' width='442' height='12' rx='6' fill='#F2C811' opacity='0.9'>
-<animate attributeName='width' values='0;442;442' keyTimes='0;0.6;1' dur='2.4s' repeatCount='indefinite'/></rect><text x='40' y='138' font-size='13' fill='#e6edf3'>Power Query</text>
-<rect x='200' y='126' width='520' height='12' rx='6' fill='#0b1a21'/>
-<rect x='200' y='126' width='457' height='12' rx='6' fill='#F2C811' opacity='0.9'>
-<animate attributeName='width' values='0;457;457' keyTimes='0;0.6;1' dur='2.4s' repeatCount='indefinite'/></rect><text x='40' y='168' font-size='13' fill='#e6edf3'>Data Modeling</text>
-<rect x='200' y='156' width='520' height='12' rx='6' fill='#0b1a21'/>
-<rect x='200' y='156' width='447' height='12' rx='6' fill='#F2C811' opacity='0.9'>
-<animate attributeName='width' values='0;447;447' keyTimes='0;0.6;1' dur='2.4s' repeatCount='indefinite'/></rect><text x='40' y='196' font-size='12' letter-spacing='3' fill='#217346'>SPREADSHEETS</text><text x='40' y='228' font-size='13' fill='#e6edf3'>Excel</text>
-<rect x='200' y='216' width='520' height='12' rx='6' fill='#0b1a21'/>
-<rect x='200' y='216' width='494' height='12' rx='6' fill='#217346' opacity='0.9'>
-<animate attributeName='width' values='0;494;494' keyTimes='0;0.6;1' dur='2.4s' repeatCount='indefinite'/></rect><text x='40' y='258' font-size='13' fill='#e6edf3'>Pivot Tables</text>
-<rect x='200' y='246' width='520' height='12' rx='6' fill='#0b1a21'/>
-<rect x='200' y='246' width='468' height='12' rx='6' fill='#217346' opacity='0.9'>
-<animate attributeName='width' values='0;468;468' keyTimes='0;0.6;1' dur='2.4s' repeatCount='indefinite'/></rect><text x='40' y='288' font-size='13' fill='#e6edf3'>Power Pivot</text>
-<rect x='200' y='276' width='520' height='12' rx='6' fill='#0b1a21'/>
-<rect x='200' y='276' width='436' height='12' rx='6' fill='#217346' opacity='0.9'>
-<animate attributeName='width' values='0;436;436' keyTimes='0;0.6;1' dur='2.4s' repeatCount='indefinite'/></rect><text x='40' y='318' font-size='13' fill='#e6edf3'>Advanced Functions</text>
-<rect x='200' y='306' width='520' height='12' rx='6' fill='#0b1a21'/>
-<rect x='200' y='306' width='457' height='12' rx='6' fill='#217346' opacity='0.9'>
-<animate attributeName='width' values='0;457;457' keyTimes='0;0.6;1' dur='2.4s' repeatCount='indefinite'/></rect><text x='40' y='346' font-size='12' letter-spacing='3' fill='#4169E1'>DATA</text><text x='40' y='378' font-size='13' fill='#e6edf3'>SQL (PostgreSQL)</text>
-<rect x='200' y='366' width='520' height='12' rx='6' fill='#0b1a21'/>
-<rect x='200' y='366' width='416' height='12' rx='6' fill='#4169E1' opacity='0.9'>
-<animate attributeName='width' values='0;416;416' keyTimes='0;0.6;1' dur='2.4s' repeatCount='indefinite'/></rect><text x='40' y='408' font-size='13' fill='#e6edf3'>ETL</text>
-<rect x='200' y='396' width='520' height='12' rx='6' fill='#0b1a21'/>
-<rect x='200' y='396' width='426' height='12' rx='6' fill='#4169E1' opacity='0.9'>
-<animate attributeName='width' values='0;426;426' keyTimes='0;0.6;1' dur='2.4s' repeatCount='indefinite'/></rect><text x='40' y='438' font-size='13' fill='#e6edf3'>Data Cleaning</text>
-<rect x='200' y='426' width='520' height='12' rx='6' fill='#0b1a21'/>
-<rect x='200' y='426' width='468' height='12' rx='6' fill='#4169E1' opacity='0.9'>
-<animate attributeName='width' values='0;468;468' keyTimes='0;0.6;1' dur='2.4s' repeatCount='indefinite'/></rect><text x='40' y='468' font-size='13' fill='#e6edf3'>Statistics</text>
-<rect x='200' y='456' width='520' height='12' rx='6' fill='#0b1a21'/>
-<rect x='200' y='456' width='405' height='12' rx='6' fill='#4169E1' opacity='0.9'>
-<animate attributeName='width' values='0;405;405' keyTimes='0;0.6;1' dur='2.4s' repeatCount='indefinite'/></rect></svg>
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='250' viewBox='0 0 900 250' font-family='Segoe UI, Arial, sans-serif'>
+<rect width='900' height='250' rx='14' fill='#0d1117' stroke='#2c5364' stroke-opacity='0.6'/>
+<text x='34' y='24' font-size='12' letter-spacing='3' fill='#9db4bd'>HOW I WORK WITH DATA</text>
+<path d='M190 62.0 L202 62.0' fill='none' stroke='#2c5364' stroke-width='2'/>
+<path d='M190 62.0 L202 62.0' fill='none' stroke='#2DD4BF' stroke-width='2' stroke-dasharray='6 8' stroke-linecap='round'>
+<animate attributeName='stroke-dashoffset' values='28;0' dur='1s' repeatCount='indefinite'/></path>
+<circle r='3.5' fill='#2DD4BF'><animateMotion path='M190 62.0 L202 62.0' dur='1.4s' begin='0.0s' repeatCount='indefinite'/></circle>
+<path d='M202 62.0 l-7 -4 v8 z' fill='#2DD4BF'/><path d='M362 62.0 L374 62.0' fill='none' stroke='#2c5364' stroke-width='2'/>
+<path d='M362 62.0 L374 62.0' fill='none' stroke='#F2C811' stroke-width='2' stroke-dasharray='6 8' stroke-linecap='round'>
+<animate attributeName='stroke-dashoffset' values='28;0' dur='1s' repeatCount='indefinite'/></path>
+<circle r='3.5' fill='#F2C811'><animateMotion path='M362 62.0 L374 62.0' dur='1.4s' begin='0.25s' repeatCount='indefinite'/></circle>
+<path d='M374 62.0 l-7 -4 v8 z' fill='#F2C811'/><path d='M534 62.0 L546 62.0' fill='none' stroke='#2c5364' stroke-width='2'/>
+<path d='M534 62.0 L546 62.0' fill='none' stroke='#EC4899' stroke-width='2' stroke-dasharray='6 8' stroke-linecap='round'>
+<animate attributeName='stroke-dashoffset' values='28;0' dur='1s' repeatCount='indefinite'/></path>
+<circle r='3.5' fill='#EC4899'><animateMotion path='M534 62.0 L546 62.0' dur='1.4s' begin='0.5s' repeatCount='indefinite'/></circle>
+<path d='M546 62.0 l-7 -4 v8 z' fill='#EC4899'/><path d='M706 62.0 L718 62.0' fill='none' stroke='#2c5364' stroke-width='2'/>
+<path d='M706 62.0 L718 62.0' fill='none' stroke='#4ade80' stroke-width='2' stroke-dasharray='6 8' stroke-linecap='round'>
+<animate attributeName='stroke-dashoffset' values='28;0' dur='1s' repeatCount='indefinite'/></path>
+<circle r='3.5' fill='#4ade80'><animateMotion path='M706 62.0 L718 62.0' dur='1.4s' begin='0.75s' repeatCount='indefinite'/></circle>
+<path d='M718 62.0 l-7 -4 v8 z' fill='#4ade80'/>
+<g>
+<rect x='34' y='40' width='152' height='44' rx='12' fill='#0b1a21' stroke='#38BDF8' stroke-width='1.5'>
+<animate attributeName='stroke-opacity' values='1;0.35;1' dur='2.5s' begin='0.0s' repeatCount='indefinite'/></rect>
+<text x='110.0' y='67' text-anchor='middle' font-size='12' font-weight='700' letter-spacing='1' fill='#38BDF8'>DATA SOURCES</text>
+</g><rect x='38' y='96' width='144' height='22' rx='11' fill='#132a35' stroke='#38BDF8' stroke-opacity='0.35'/>
+<text x='110.0' y='111' text-anchor='middle' font-size='10.5' fill='#e6edf3'>Excel files</text><rect x='38' y='124' width='144' height='22' rx='11' fill='#132a35' stroke='#38BDF8' stroke-opacity='0.35'/>
+<text x='110.0' y='139' text-anchor='middle' font-size='10.5' fill='#e6edf3'>SQL (PostgreSQL)</text><g>
+<rect x='206' y='40' width='152' height='44' rx='12' fill='#0b1a21' stroke='#2DD4BF' stroke-width='1.5'>
+<animate attributeName='stroke-opacity' values='1;0.35;1' dur='2.5s' begin='0.5s' repeatCount='indefinite'/></rect>
+<text x='282.0' y='67' text-anchor='middle' font-size='12' font-weight='700' letter-spacing='1' fill='#2DD4BF'>CLEANING</text>
+</g><rect x='210' y='96' width='144' height='22' rx='11' fill='#132a35' stroke='#2DD4BF' stroke-opacity='0.35'/>
+<text x='282.0' y='111' text-anchor='middle' font-size='10.5' fill='#e6edf3'>Power Query</text><rect x='210' y='124' width='144' height='22' rx='11' fill='#132a35' stroke='#2DD4BF' stroke-opacity='0.35'/>
+<text x='282.0' y='139' text-anchor='middle' font-size='10.5' fill='#e6edf3'>Data Cleaning</text><rect x='210' y='152' width='144' height='22' rx='11' fill='#132a35' stroke='#2DD4BF' stroke-opacity='0.35'/>
+<text x='282.0' y='167' text-anchor='middle' font-size='10.5' fill='#e6edf3'>Normalization</text><g>
+<rect x='378' y='40' width='152' height='44' rx='12' fill='#0b1a21' stroke='#F2C811' stroke-width='1.5'>
+<animate attributeName='stroke-opacity' values='1;0.35;1' dur='2.5s' begin='1.0s' repeatCount='indefinite'/></rect>
+<text x='454.0' y='67' text-anchor='middle' font-size='12' font-weight='700' letter-spacing='1' fill='#F2C811'>MODELING</text>
+</g><rect x='382' y='96' width='144' height='22' rx='11' fill='#132a35' stroke='#F2C811' stroke-opacity='0.35'/>
+<text x='454.0' y='111' text-anchor='middle' font-size='10.5' fill='#e6edf3'>Star Schema</text><rect x='382' y='124' width='144' height='22' rx='11' fill='#132a35' stroke='#F2C811' stroke-opacity='0.35'/>
+<text x='454.0' y='139' text-anchor='middle' font-size='10.5' fill='#e6edf3'>Data Modeling</text><rect x='382' y='152' width='144' height='22' rx='11' fill='#132a35' stroke='#F2C811' stroke-opacity='0.35'/>
+<text x='454.0' y='167' text-anchor='middle' font-size='10.5' fill='#e6edf3'>DAX</text><g>
+<rect x='550' y='40' width='152' height='44' rx='12' fill='#0b1a21' stroke='#EC4899' stroke-width='1.5'>
+<animate attributeName='stroke-opacity' values='1;0.35;1' dur='2.5s' begin='1.5s' repeatCount='indefinite'/></rect>
+<text x='626.0' y='67' text-anchor='middle' font-size='12' font-weight='700' letter-spacing='1' fill='#EC4899'>ANALYSIS</text>
+</g><rect x='554' y='96' width='144' height='22' rx='11' fill='#132a35' stroke='#EC4899' stroke-opacity='0.35'/>
+<text x='626.0' y='111' text-anchor='middle' font-size='10.5' fill='#e6edf3'>Statistics</text><rect x='554' y='124' width='144' height='22' rx='11' fill='#132a35' stroke='#EC4899' stroke-opacity='0.35'/>
+<text x='626.0' y='139' text-anchor='middle' font-size='10.5' fill='#e6edf3'>Pivot Tables</text><rect x='554' y='152' width='144' height='22' rx='11' fill='#132a35' stroke='#EC4899' stroke-opacity='0.35'/>
+<text x='626.0' y='167' text-anchor='middle' font-size='10.5' fill='#e6edf3'>Power Pivot</text><g>
+<rect x='722' y='40' width='152' height='44' rx='12' fill='#0b1a21' stroke='#4ade80' stroke-width='1.5'>
+<animate attributeName='stroke-opacity' values='1;0.35;1' dur='2.5s' begin='2.0s' repeatCount='indefinite'/></rect>
+<text x='798.0' y='67' text-anchor='middle' font-size='12' font-weight='700' letter-spacing='1' fill='#4ade80'>DASHBOARDS</text>
+</g><rect x='726' y='96' width='144' height='22' rx='11' fill='#132a35' stroke='#4ade80' stroke-opacity='0.35'/>
+<text x='798.0' y='111' text-anchor='middle' font-size='10.5' fill='#e6edf3'>Power BI</text><rect x='726' y='124' width='144' height='22' rx='11' fill='#132a35' stroke='#4ade80' stroke-opacity='0.35'/>
+<text x='798.0' y='139' text-anchor='middle' font-size='10.5' fill='#e6edf3'>Excel Dashboards</text><rect x='726' y='152' width='144' height='22' rx='11' fill='#132a35' stroke='#4ade80' stroke-opacity='0.35'/>
+<text x='798.0' y='167' text-anchor='middle' font-size='10.5' fill='#e6edf3'>Slicers</text>
+</svg>
