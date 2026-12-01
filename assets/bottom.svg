@@ -3,32 +3,34 @@
 <rect width='900' height='260' rx='16' fill='url(#bg)' stroke='#2c5364' stroke-opacity='0.6'/>
 
 <!-- CERTIFICATION -->
-<text x='40' y='40' font-size='12' letter-spacing='3' fill='#F2C811'>CERTIFICATION</text>
-<circle cx='70' cy='105' r='34' fill='none' stroke='#F2C811' stroke-width='2' stroke-dasharray='5 6'>
-<animateTransform attributeName='transform' type='rotate' from='0 70 105' to='360 70 105' dur='12s' repeatCount='indefinite'/></circle>
-<g transform='translate(70,105)'>
+<text x='40' y='38' font-size='12' letter-spacing='3' fill='#F2C811'>CERTIFICATION</text>
+<circle cx='72' cy='102' r='44' fill='none' stroke='#F2C811' stroke-width='2' stroke-dasharray='5 6'>
+<animateTransform attributeName='transform' type='rotate' from='0 72 102' to='360 72 102' dur='12s' repeatCount='indefinite'/></circle>
+<g transform='translate(72,102)'>
 <path d='M-12 -14 h24 v20 l-12 10 l-12 -10 z' fill='none' stroke='#F2C811' stroke-width='2'/>
 <path d='M-6 -6 l4 5 l8 -9' fill='none' stroke='#4ade80' stroke-width='2.5' stroke-linecap='round'/>
 </g>
-<text x='125' y='96' font-size='17' font-weight='700' fill='#ffffff'>Data Analysis Diploma</text>
-<text x='125' y='118' font-size='12.5' fill='#9db4bd'>Excel and Power BI · Growth</text>
+<text x='135' y='84' font-size='16' font-weight='700' fill='#ffffff'>Google Data Analytics Certificate</text>
+<text x='135' y='104' font-size='12' fill='#9db4bd'>Google</text>
+<text x='135' y='136' font-size='16' font-weight='700' fill='#ffffff'>Data Analysis Diploma</text>
+<text x='135' y='156' font-size='12' fill='#9db4bd'>Excel and Power BI · Growth</text>
 
 <!-- LANGUAGES -->
-<text x='470' y='40' font-size='12' letter-spacing='3' fill='#2DD4BF'>LANGUAGES</text>
+<text x='520' y='38' font-size='12' letter-spacing='3' fill='#2DD4BF'>LANGUAGES</text>
 <g>
-<rect x='470' y='62' width='180' height='40' rx='10' fill='#0b1a21' stroke='#2DD4BF' stroke-opacity='0.5'/>
-<text x='482' y='87' font-size='14' font-weight='700' fill='#2DD4BF'>Arabic</text>
-<text x='640' y='87' text-anchor='end' font-size='11' fill='#9db4bd'>NATIVE</text>
-<rect x='470' y='112' width='180' height='40' rx='10' fill='#0b1a21' stroke='#2DD4BF' stroke-opacity='0.5'/>
-<text x='482' y='137' font-size='14' font-weight='700' fill='#2DD4BF'>English</text>
-<text x='640' y='137' text-anchor='end' font-size='11' fill='#9db4bd'>VERY GOOD</text>
+<rect x='520' y='60' width='200' height='40' rx='10' fill='#0b1a21' stroke='#2DD4BF' stroke-opacity='0.5'/>
+<text x='532' y='85' font-size='14' font-weight='700' fill='#2DD4BF'>Arabic</text>
+<text x='708' y='85' text-anchor='end' font-size='11' fill='#9db4bd'>NATIVE</text>
+<rect x='520' y='110' width='200' height='40' rx='10' fill='#0b1a21' stroke='#2DD4BF' stroke-opacity='0.5'/>
+<text x='532' y='135' font-size='14' font-weight='700' fill='#2DD4BF'>English</text>
+<text x='708' y='135' text-anchor='end' font-size='11' fill='#9db4bd'>VERY GOOD</text>
 </g>
-<g transform='translate(700,88)'><path d='M0 0 a4 4 0 0 1 4 -4' fill='none' stroke='#2DD4BF' stroke-width='2' opacity='0.9'><animate attributeName='opacity' values='0.9;0.15;0.9' dur='1.6s' begin='0.0s' repeatCount='indefinite'/></path> <path d='M9 0 a8 8 0 0 1 8 -8' fill='none' stroke='#2DD4BF' stroke-width='2' opacity='0.65'><animate attributeName='opacity' values='0.65;0.15;0.65' dur='1.6s' begin='0.2s' repeatCount='indefinite'/></path> <path d='M18 0 a12 12 0 0 1 12 -12' fill='none' stroke='#2DD4BF' stroke-width='2' opacity='0.4'><animate attributeName='opacity' values='0.4;0.15;0.4' dur='1.6s' begin='0.4s' repeatCount='indefinite'/></path></g>
+<g transform='translate(768,88)'><path d='M0 0 a4 4 0 0 1 4 -4' fill='none' stroke='#2DD4BF' stroke-width='2' opacity='0.9'><animate attributeName='opacity' values='0.9;0.15;0.9' dur='1.6s' begin='0.0s' repeatCount='indefinite'/></path> <path d='M9 0 a8 8 0 0 1 8 -8' fill='none' stroke='#2DD4BF' stroke-width='2' opacity='0.65'><animate attributeName='opacity' values='0.65;0.15;0.65' dur='1.6s' begin='0.2s' repeatCount='indefinite'/></path> <path d='M18 0 a12 12 0 0 1 12 -12' fill='none' stroke='#2DD4BF' stroke-width='2' opacity='0.4'><animate attributeName='opacity' values='0.4;0.15;0.4' dur='1.6s' begin='0.4s' repeatCount='indefinite'/></path></g>
 
 <!-- CONNECT -->
-<text x='40' y='185' font-size='12' letter-spacing='3' fill='#38BDF8'>CONNECT</text>
-<circle cx='56' cy='222' r='5' fill='#4ade80'><animate attributeName='opacity' values='1;0.2;1' dur='1.5s' repeatCount='indefinite'/></circle>
-<circle cx='56' cy='222' r='10' fill='none' stroke='#4ade80' stroke-opacity='0.5'><animate attributeName='r' values='6;16' dur='1.5s' repeatCount='indefinite'/><animate attributeName='stroke-opacity' values='0.6;0' dur='1.5s' repeatCount='indefinite'/></circle>
-<text x='76' y='228' font-size='15' font-weight='700' fill='#ffffff'>Open to data analyst roles and collaborations</text>
-<text x='470' y='228' font-size='13' fill='#9db4bd'>Find me on LinkedIn or explore my full portfolio below</text>
+<text x='40' y='196' font-size='12' letter-spacing='3' fill='#38BDF8'>CONNECT</text>
+<circle cx='56' cy='232' r='5' fill='#4ade80'><animate attributeName='opacity' values='1;0.2;1' dur='1.5s' repeatCount='indefinite'/></circle>
+<circle cx='56' cy='232' r='10' fill='none' stroke='#4ade80' stroke-opacity='0.5'><animate attributeName='r' values='6;16' dur='1.5s' repeatCount='indefinite'/><animate attributeName='stroke-opacity' values='0.6;0' dur='1.5s' repeatCount='indefinite'/></circle>
+<text x='76' y='238' font-size='15' font-weight='700' fill='#ffffff'>Open to data analyst roles and collaborations</text>
+<text x='470' y='238' font-size='13' fill='#9db4bd'>Find me on LinkedIn or explore my full portfolio below</text>
 </svg>
