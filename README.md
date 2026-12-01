@@ -68,13 +68,6 @@ I've built **7 dashboard projects** in Power BI and Excel using star schema mode
 
 <div align="center">
 
-<a href="https://github.com/Asmaa-zaher/adidas-sales-customer-insights-powerbi"><img src="https://opengraph.githubassets.com/1/Asmaa-zaher/adidas-sales-customer-insights-powerbi" width="49%" alt="Adidas Sales and Customer Insights, Power BI"></a>
-<a href="https://github.com/Asmaa-zaher/superstore-sales-performance-powerbi"><img src="https://opengraph.githubassets.com/1/Asmaa-zaher/superstore-sales-performance-powerbi" width="49%" alt="Superstore Sales and Performance, Power BI"></a>
-<a href="https://github.com/Asmaa-zaher/marketing-analytics-powerbi"><img src="https://opengraph.githubassets.com/1/Asmaa-zaher/marketing-analytics-powerbi" width="49%" alt="Marketing Analytics, Power BI"></a>
-<a href="https://github.com/Asmaa-zaher/imdb-movie-analytics-powerbi"><img src="https://opengraph.githubassets.com/1/Asmaa-zaher/imdb-movie-analytics-powerbi" width="49%" alt="IMDb Movie Analytics, Power BI"></a>
-<a href="https://github.com/Asmaa-zaher/bank-customer-churn-analysis-excel"><img src="https://opengraph.githubassets.com/1/Asmaa-zaher/bank-customer-churn-analysis-excel" width="49%" alt="Bank Customer Churn Analysis, Excel"></a>
-<a href="https://github.com/Asmaa-zaher/hr-salary-analytics-excel"><img src="https://opengraph.githubassets.com/1/Asmaa-zaher/hr-salary-analytics-excel" width="49%" alt="HR and Salary Analytics, Excel"></a>
-<a href="https://github.com/Asmaa-zaher/sales-shipping-analytics-excel"><img src="https://opengraph.githubassets.com/1/Asmaa-zaher/sales-shipping-analytics-excel" width="49%" alt="Sales and Shipping Analytics, Excel"></a>
 
 </div>
 
