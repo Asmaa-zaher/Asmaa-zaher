@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Asmaa-zaher/Asmaa-zaher/d3f5178fd2a1cb0d6d9da0c9faec4e23bd80f92b/assets/header.svg" width="100%" alt="Asmaa Zaher - Data Analyst" />
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/Asmaa-zaher/abf20009561e5c26e36d2306a7bcd780ad5b1b60/assets/header.svg" width="100%" alt="Asmaa Zaher - Data Analyst" />
 
 <div align="center">
 
@@ -17,7 +17,7 @@ I've built **7 dashboard projects** in Power BI and Excel using star schema mode
 ## 🛠️ Skills
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/Asmaa-zaher/Asmaa-zaher/d3f5178fd2a1cb0d6d9da0c9faec4e23bd80f92b/assets/skills.svg" width="100%" alt="Skills - animated chart" />
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/Asmaa-zaher/abf20009561e5c26e36d2306a7bcd780ad5b1b60/assets/skills.svg" width="100%" alt="Skills - animated chart" />
 </p>
 
 
@@ -26,13 +26,13 @@ I've built **7 dashboard projects** in Power BI and Excel using star schema mode
 ## 📊 Featured projects
 
 <p align="center">
-<a href="https://github.com/Asmaa-zaher/adidas-sales-customer-insights-powerbi"><img src="https://raw.githubusercontent.com/Asmaa-zaher/Asmaa-zaher/d3f5178fd2a1cb0d6d9da0c9faec4e23bd80f92b/assets/cards/adidas.svg" width="100%" alt="adidas-sales-customer-insights-powerbi" /></a>
-<a href="https://github.com/Asmaa-zaher/superstore-sales-performance-powerbi"><img src="https://raw.githubusercontent.com/Asmaa-zaher/Asmaa-zaher/d3f5178fd2a1cb0d6d9da0c9faec4e23bd80f92b/assets/cards/superstore.svg" width="100%" alt="superstore-sales-performance-powerbi" /></a>
-<a href="https://github.com/Asmaa-zaher/marketing-analytics-powerbi"><img src="https://raw.githubusercontent.com/Asmaa-zaher/Asmaa-zaher/d3f5178fd2a1cb0d6d9da0c9faec4e23bd80f92b/assets/cards/marketing.svg" width="100%" alt="marketing-analytics-powerbi" /></a>
-<a href="https://github.com/Asmaa-zaher/imdb-movie-analytics-powerbi"><img src="https://raw.githubusercontent.com/Asmaa-zaher/Asmaa-zaher/d3f5178fd2a1cb0d6d9da0c9faec4e23bd80f92b/assets/cards/imdb.svg" width="100%" alt="imdb-movie-analytics-powerbi" /></a>
-<a href="https://github.com/Asmaa-zaher/bank-customer-churn-analysis-excel"><img src="https://raw.githubusercontent.com/Asmaa-zaher/Asmaa-zaher/d3f5178fd2a1cb0d6d9da0c9faec4e23bd80f92b/assets/cards/bank-churn.svg" width="100%" alt="bank-customer-churn-analysis-excel" /></a>
-<a href="https://github.com/Asmaa-zaher/hr-salary-analytics-excel"><img src="https://raw.githubusercontent.com/Asmaa-zaher/Asmaa-zaher/d3f5178fd2a1cb0d6d9da0c9faec4e23bd80f92b/assets/cards/hr-salary.svg" width="100%" alt="hr-salary-analytics-excel" /></a>
-<a href="https://github.com/Asmaa-zaher/sales-shipping-analytics-excel"><img src="https://raw.githubusercontent.com/Asmaa-zaher/Asmaa-zaher/d3f5178fd2a1cb0d6d9da0c9faec4e23bd80f92b/assets/cards/sales-shipping.svg" width="100%" alt="sales-shipping-analytics-excel" /></a>
+<a href="https://github.com/Asmaa-zaher/adidas-sales-customer-insights-powerbi"><img src="https://raw.githubusercontent.com/Asmaa-zaher/Asmaa-zaher/abf20009561e5c26e36d2306a7bcd780ad5b1b60/assets/cards/adidas.svg" width="100%" alt="adidas-sales-customer-insights-powerbi" /></a>
+<a href="https://github.com/Asmaa-zaher/superstore-sales-performance-powerbi"><img src="https://raw.githubusercontent.com/Asmaa-zaher/Asmaa-zaher/abf20009561e5c26e36d2306a7bcd780ad5b1b60/assets/cards/superstore.svg" width="100%" alt="superstore-sales-performance-powerbi" /></a>
+<a href="https://github.com/Asmaa-zaher/marketing-analytics-powerbi"><img src="https://raw.githubusercontent.com/Asmaa-zaher/Asmaa-zaher/abf20009561e5c26e36d2306a7bcd780ad5b1b60/assets/cards/marketing.svg" width="100%" alt="marketing-analytics-powerbi" /></a>
+<a href="https://github.com/Asmaa-zaher/imdb-movie-analytics-powerbi"><img src="https://raw.githubusercontent.com/Asmaa-zaher/Asmaa-zaher/abf20009561e5c26e36d2306a7bcd780ad5b1b60/assets/cards/imdb.svg" width="100%" alt="imdb-movie-analytics-powerbi" /></a>
+<a href="https://github.com/Asmaa-zaher/bank-customer-churn-analysis-excel"><img src="https://raw.githubusercontent.com/Asmaa-zaher/Asmaa-zaher/abf20009561e5c26e36d2306a7bcd780ad5b1b60/assets/cards/bank-churn.svg" width="100%" alt="bank-customer-churn-analysis-excel" /></a>
+<a href="https://github.com/Asmaa-zaher/hr-salary-analytics-excel"><img src="https://raw.githubusercontent.com/Asmaa-zaher/Asmaa-zaher/abf20009561e5c26e36d2306a7bcd780ad5b1b60/assets/cards/hr-salary.svg" width="100%" alt="hr-salary-analytics-excel" /></a>
+<a href="https://github.com/Asmaa-zaher/sales-shipping-analytics-excel"><img src="https://raw.githubusercontent.com/Asmaa-zaher/Asmaa-zaher/abf20009561e5c26e36d2306a7bcd780ad5b1b60/assets/cards/sales-shipping.svg" width="100%" alt="sales-shipping-analytics-excel" /></a>
 </p>
 
 <div align="center">
@@ -54,19 +54,15 @@ I've built **7 dashboard projects** in Power BI and Excel using star schema mode
 
 <img src="https://cdn.jsdelivr.net/gh/Asmaa-zaher/Asmaa-zaher@main/assets/flow-divider.svg" width="100%" alt="" />
 
-## 🎓 Certification
+## ✨ Certification, Languages & Connect
 
-- Data Analysis Diploma (Excel and Power BI), Growth
-
-## 🌍 Languages
-
-Arabic (native) · English (very good)
-
-## 📫 Connect
+<p align="center">
+<img src="https://raw.githubusercontent.com/Asmaa-zaher/Asmaa-zaher/abf20009561e5c26e36d2306a7bcd780ad5b1b60/assets/bottom.svg" width="100%" alt="Certification, languages and connect - animated panel" />
+</p>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=2C5364&center=true&vCenter=true&width=560&lines=Let%27s+turn+data+into+decisions+together;Connect+with+me+on+LinkedIn;Or+explore+my+full+portfolio)](https://linkedin.com/in/asmaa-zaher-6381b0256)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=2C5364&center=true&vCenter=true&width=560&lines=Turning+data+into+decisions+together;Connect+with+me+on+LinkedIn;Explore+my+full+portfolio)](https://linkedin.com/in/asmaa-zaher-6381b0256)
 
 <a href="https://linkedin.com/in/asmaa-zaher-6381b0256"><img src="https://img.shields.io/badge/LinkedIn-Asmaa_Zaher-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Asmaa Zaher on LinkedIn"></a>
 <a href="https://www.portofly.com/en/asmaa-proflio"><img src="https://img.shields.io/badge/Portfolio-Asmaa_Zaher-2C5364?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Asmaa Zaher's portfolio"></a>
