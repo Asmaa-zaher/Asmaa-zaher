@@ -12,6 +12,8 @@ I'm a data analyst who supports departments with Excel and Power BI at Fadl Mode
 
 I've built **7 dashboard projects** in Power BI and Excel using star schema modeling, DAX and Power Query.
 
+<img src="https://cdn.jsdelivr.net/gh/Asmaa-zaher/Asmaa-zaher@main/assets/flow-divider.svg" width="100%" alt="" />
+
 ## 🛠️ Skills
 
 <div align="center">
@@ -50,6 +52,8 @@ I've built **7 dashboard projects** in Power BI and Excel using star schema mode
 ![Data Visualization](https://img.shields.io/badge/Data_Visualization-2C5364?style=for-the-badge)
 ![Reporting & Insights](https://img.shields.io/badge/Reporting_%26_Insights-2C5364?style=for-the-badge)
 
+<img src="https://cdn.jsdelivr.net/gh/Asmaa-zaher/Asmaa-zaher@main/assets/flow-divider.svg" width="100%" alt="" />
+
 ## 📊 Featured projects
 
 <div align="center">
@@ -64,13 +68,19 @@ I've built **7 dashboard projects** in Power BI and Excel using star schema mode
 
 </div>
 
-### 📈 Contribution activity
+<img src="https://cdn.jsdelivr.net/gh/Asmaa-zaher/Asmaa-zaher@main/assets/flow-divider.svg" width="100%" alt="" />
+
+## 📈 GitHub analytics
 
 <div align="center">
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Asmaa-zaher&theme=github_dark" width="100%" alt="Asmaa Zaher's GitHub contribution chart">
 
+<img src="https://streak-stats.demolab.com?user=Asmaa-zaher&theme=dark&background=0f2027&ring=f2c811&fire=f2c811&currStreakLabel=2c5364&hide_border=true" width="55%" alt="Asmaa Zaher's GitHub streak stats">
+
 </div>
+
+<img src="https://cdn.jsdelivr.net/gh/Asmaa-zaher/Asmaa-zaher@main/assets/flow-divider.svg" width="100%" alt="" />
 
 ## 🎓 Certification
 
