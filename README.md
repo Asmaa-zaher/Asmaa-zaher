@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:2c5364,100:f2c811&height=180&section=header&text=Asmaa%20Zaher&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Analyst%20%7C%20Power%20BI%20%7C%20Excel&descAlignY=58&descSize=18" width="100%" alt="Asmaa Zaher, Data Analyst" />
+<img src="https://raw.githack.com/Asmaa-zaher/Asmaa-zaher/main/assets/header.svg" width="100%" alt="Asmaa Zaher - Data Analyst" />
 
 <div align="center">
 
@@ -16,41 +16,10 @@ I've built **7 dashboard projects** in Power BI and Excel using star schema mode
 
 ## 🛠️ Skills
 
-<div align="center">
+<p align="center">
+<img src="https://raw.githack.com/Asmaa-zaher/Asmaa-zaher/main/assets/skills.svg" width="100%" alt="Skills - animated chart" />
+</p>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=F2C811&center=true&vCenter=true&width=680&lines=Business+Intelligence:+Power+BI+%7C+DAX+%7C+Power+Query+%7C+Star+Schema;Spreadsheets:+Excel+%7C+Pivot+Tables+%7C+Power+Pivot+%7C+Slicers;Data:+SQL+(PostgreSQL)+%7C+ETL+%7C+Data+Cleaning+%7C+Statistics;Focus:+Data+Analysis+%7C+Visualization+%7C+Reporting+%26+Insights)](https://github.com/Asmaa-zaher)
-
-</div>
-
-**📊 Business Intelligence**
-
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Power Query](https://img.shields.io/badge/Power_Query-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Data Modeling](https://img.shields.io/badge/Data_Modeling-F2C811?style=for-the-badge)
-![Star Schema](https://img.shields.io/badge/Star_Schema-F2C811?style=for-the-badge)
-
-**📑 Spreadsheets**
-
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Pivot Tables](https://img.shields.io/badge/Pivot_Tables-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Power Pivot](https://img.shields.io/badge/Power_Pivot-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Advanced Functions](https://img.shields.io/badge/Advanced_Functions-217346?style=for-the-badge)
-![Slicers](https://img.shields.io/badge/Slicers-217346?style=for-the-badge)
-
-**🗄️ Data**
-
-![SQL (PostgreSQL)](https://img.shields.io/badge/SQL_(PostgreSQL)-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![ETL](https://img.shields.io/badge/ETL-4169E1?style=for-the-badge)
-![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-4169E1?style=for-the-badge)
-![Normalization](https://img.shields.io/badge/Normalization-4169E1?style=for-the-badge)
-![Statistics](https://img.shields.io/badge/Statistics-4169E1?style=for-the-badge)
-
-**🎯 Focus**
-
-![Data Analysis](https://img.shields.io/badge/Data_Analysis-2C5364?style=for-the-badge)
-![Data Visualization](https://img.shields.io/badge/Data_Visualization-2C5364?style=for-the-badge)
-![Reporting & Insights](https://img.shields.io/badge/Reporting_%26_Insights-2C5364?style=for-the-badge)
 
 <img src="https://cdn.jsdelivr.net/gh/Asmaa-zaher/Asmaa-zaher@main/assets/flow-divider.svg" width="100%" alt="" />
 
