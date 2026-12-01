@@ -1,0 +1,39 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='900' height='506' viewBox='0 0 900 506' font-family='Segoe UI, Arial, sans-serif'>
+<rect width='900' height='506' rx='14' fill='#0d1117' stroke='#2c5364' stroke-opacity='0.6'/>
+<text x='40' y='28' font-size='13' letter-spacing='3' fill='#9db4bd'>SKILL LEVELS  ·  DAILY TOOLS SINCE 2020</text><text x='40' y='46' font-size='12' letter-spacing='3' fill='#F2C811'>BUSINESS INTELLIGENCE</text><text x='40' y='78' font-size='13' fill='#e6edf3'>Power BI</text>
+<rect x='200' y='66' width='520' height='12' rx='6' fill='#0b1a21'/>
+<rect x='200' y='66' width='478' height='12' rx='6' fill='#F2C811' opacity='0.9'>
+<animate attributeName='width' values='0;478;478' keyTimes='0;0.6;1' dur='2.4s' repeatCount='indefinite'/></rect><text x='40' y='108' font-size='13' fill='#e6edf3'>DAX</text>
+<rect x='200' y='96' width='520' height='12' rx='6' fill='#0b1a21'/>
+<rect x='200' y='96' width='442' height='12' rx='6' fill='#F2C811' opacity='0.9'>
+<animate attributeName='width' values='0;442;442' keyTimes='0;0.6;1' dur='2.4s' repeatCount='indefinite'/></rect><text x='40' y='138' font-size='13' fill='#e6edf3'>Power Query</text>
+<rect x='200' y='126' width='520' height='12' rx='6' fill='#0b1a21'/>
+<rect x='200' y='126' width='457' height='12' rx='6' fill='#F2C811' opacity='0.9'>
+<animate attributeName='width' values='0;457;457' keyTimes='0;0.6;1' dur='2.4s' repeatCount='indefinite'/></rect><text x='40' y='168' font-size='13' fill='#e6edf3'>Data Modeling</text>
+<rect x='200' y='156' width='520' height='12' rx='6' fill='#0b1a21'/>
+<rect x='200' y='156' width='447' height='12' rx='6' fill='#F2C811' opacity='0.9'>
+<animate attributeName='width' values='0;447;447' keyTimes='0;0.6;1' dur='2.4s' repeatCount='indefinite'/></rect><text x='40' y='196' font-size='12' letter-spacing='3' fill='#217346'>SPREADSHEETS</text><text x='40' y='228' font-size='13' fill='#e6edf3'>Excel</text>
+<rect x='200' y='216' width='520' height='12' rx='6' fill='#0b1a21'/>
+<rect x='200' y='216' width='494' height='12' rx='6' fill='#217346' opacity='0.9'>
+<animate attributeName='width' values='0;494;494' keyTimes='0;0.6;1' dur='2.4s' repeatCount='indefinite'/></rect><text x='40' y='258' font-size='13' fill='#e6edf3'>Pivot Tables</text>
+<rect x='200' y='246' width='520' height='12' rx='6' fill='#0b1a21'/>
+<rect x='200' y='246' width='468' height='12' rx='6' fill='#217346' opacity='0.9'>
+<animate attributeName='width' values='0;468;468' keyTimes='0;0.6;1' dur='2.4s' repeatCount='indefinite'/></rect><text x='40' y='288' font-size='13' fill='#e6edf3'>Power Pivot</text>
+<rect x='200' y='276' width='520' height='12' rx='6' fill='#0b1a21'/>
+<rect x='200' y='276' width='436' height='12' rx='6' fill='#217346' opacity='0.9'>
+<animate attributeName='width' values='0;436;436' keyTimes='0;0.6;1' dur='2.4s' repeatCount='indefinite'/></rect><text x='40' y='318' font-size='13' fill='#e6edf3'>Advanced Functions</text>
+<rect x='200' y='306' width='520' height='12' rx='6' fill='#0b1a21'/>
+<rect x='200' y='306' width='457' height='12' rx='6' fill='#217346' opacity='0.9'>
+<animate attributeName='width' values='0;457;457' keyTimes='0;0.6;1' dur='2.4s' repeatCount='indefinite'/></rect><text x='40' y='346' font-size='12' letter-spacing='3' fill='#4169E1'>DATA</text><text x='40' y='378' font-size='13' fill='#e6edf3'>SQL (PostgreSQL)</text>
+<rect x='200' y='366' width='520' height='12' rx='6' fill='#0b1a21'/>
+<rect x='200' y='366' width='416' height='12' rx='6' fill='#4169E1' opacity='0.9'>
+<animate attributeName='width' values='0;416;416' keyTimes='0;0.6;1' dur='2.4s' repeatCount='indefinite'/></rect><text x='40' y='408' font-size='13' fill='#e6edf3'>ETL</text>
+<rect x='200' y='396' width='520' height='12' rx='6' fill='#0b1a21'/>
+<rect x='200' y='396' width='426' height='12' rx='6' fill='#4169E1' opacity='0.9'>
+<animate attributeName='width' values='0;426;426' keyTimes='0;0.6;1' dur='2.4s' repeatCount='indefinite'/></rect><text x='40' y='438' font-size='13' fill='#e6edf3'>Data Cleaning</text>
+<rect x='200' y='426' width='520' height='12' rx='6' fill='#0b1a21'/>
+<rect x='200' y='426' width='468' height='12' rx='6' fill='#4169E1' opacity='0.9'>
+<animate attributeName='width' values='0;468;468' keyTimes='0;0.6;1' dur='2.4s' repeatCount='indefinite'/></rect><text x='40' y='468' font-size='13' fill='#e6edf3'>Statistics</text>
+<rect x='200' y='456' width='520' height='12' rx='6' fill='#0b1a21'/>
+<rect x='200' y='456' width='405' height='12' rx='6' fill='#4169E1' opacity='0.9'>
+<animate attributeName='width' values='0;405;405' keyTimes='0;0.6;1' dur='2.4s' repeatCount='indefinite'/></rect></svg>
