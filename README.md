@@ -56,6 +56,16 @@ I've built **7 dashboard projects** in Power BI and Excel using star schema mode
 
 ## 📊 Featured projects
 
+<p align="center">
+<a href="https://github.com/Asmaa-zaher/adidas-sales-customer-insights-powerbi"><img src="https://cdn.jsdelivr.net/gh/Asmaa-zaher/Asmaa-zaher@main/assets/cards/adidas.svg" width="48%" alt="adidas-sales-customer-insights-powerbi" /></a>
+<a href="https://github.com/Asmaa-zaher/superstore-sales-performance-powerbi"><img src="https://cdn.jsdelivr.net/gh/Asmaa-zaher/Asmaa-zaher@main/assets/cards/superstore.svg" width="48%" alt="superstore-sales-performance-powerbi" /></a>
+<a href="https://github.com/Asmaa-zaher/marketing-analytics-powerbi"><img src="https://cdn.jsdelivr.net/gh/Asmaa-zaher/Asmaa-zaher@main/assets/cards/marketing.svg" width="48%" alt="marketing-analytics-powerbi" /></a>
+<a href="https://github.com/Asmaa-zaher/imdb-movie-analytics-powerbi"><img src="https://cdn.jsdelivr.net/gh/Asmaa-zaher/Asmaa-zaher@main/assets/cards/imdb.svg" width="48%" alt="imdb-movie-analytics-powerbi" /></a>
+<a href="https://github.com/Asmaa-zaher/bank-customer-churn-analysis-excel"><img src="https://cdn.jsdelivr.net/gh/Asmaa-zaher/Asmaa-zaher@main/assets/cards/bank-churn.svg" width="48%" alt="bank-customer-churn-analysis-excel" /></a>
+<a href="https://github.com/Asmaa-zaher/hr-salary-analytics-excel"><img src="https://cdn.jsdelivr.net/gh/Asmaa-zaher/Asmaa-zaher@main/assets/cards/hr-salary.svg" width="48%" alt="hr-salary-analytics-excel" /></a>
+<a href="https://github.com/Asmaa-zaher/sales-shipping-analytics-excel"><img src="https://cdn.jsdelivr.net/gh/Asmaa-zaher/Asmaa-zaher@main/assets/cards/sales-shipping.svg" width="48%" alt="sales-shipping-analytics-excel" /></a>
+</p>
+
 <div align="center">
 
 <a href="https://github.com/Asmaa-zaher/adidas-sales-customer-insights-powerbi"><img src="https://opengraph.githubassets.com/1/Asmaa-zaher/adidas-sales-customer-insights-powerbi" width="49%" alt="Adidas Sales and Customer Insights, Power BI"></a>
