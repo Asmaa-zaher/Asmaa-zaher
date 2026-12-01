@@ -14,7 +14,7 @@
 <text x='520' y='42' font-size='12' letter-spacing='3' fill='#38BDF8'>CONNECT</text>
 <circle cx='538' cy='86' r='5' fill='#4ade80'><animate attributeName='opacity' values='1;0.2;1' dur='1.5s' repeatCount='indefinite'/></circle>
 <circle cx='538' cy='86' r='10' fill='none' stroke='#4ade80' stroke-opacity='0.5'><animate attributeName='r' values='6;16' dur='1.5s' repeatCount='indefinite'/><animate attributeName='stroke-opacity' values='0.6;0' dur='1.5s' repeatCount='indefinite'/></circle>
-<text x='558' y='92' font-size='15.5' font-weight='700' fill='#ffffff'>Open to data analyst roles and collaborations</text>
+<text x='558' y='92' font-size='15.5' font-weight='700' fill='#ffffff'>Let's talk data and dashboards</text>
 <text x='558' y='140' font-size='13' fill='#9db4bd'>Find me on LinkedIn or explore my full portfolio below</text>
 
 <line x1='470' y1='30' x2='470' y2='160' stroke='#2c5364' stroke-opacity='0.5' stroke-dasharray='3 6'/>
