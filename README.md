@@ -14,30 +14,63 @@ I've built **7 dashboard projects** in Power BI and Excel using star schema mode
 
 ## 🛠️ Skills
 
-| Area | Tools and skills |
-|---|---|
-| Business intelligence | Power BI, DAX, Power Query, Data Modeling, Star Schema |
-| Spreadsheets | Excel, Pivot Tables, Power Pivot, Advanced Functions, Slicers |
-| Data | SQL (PostgreSQL), ETL, Data Cleaning, Normalization, Statistics |
-| Focus | Data Analysis, Data Visualization, Reporting and Insights |
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=F2C811&center=true&vCenter=true&width=680&lines=Business+Intelligence:+Power+BI+%7C+DAX+%7C+Power+Query+%7C+Star+Schema;Spreadsheets:+Excel+%7C+Pivot+Tables+%7C+Power+Pivot+%7C+Slicers;Data:+SQL+(PostgreSQL)+%7C+ETL+%7C+Data+Cleaning+%7C+Statistics;Focus:+Data+Analysis+%7C+Visualization+%7C+Reporting+%26+Insights)](https://github.com/Asmaa-zaher)
+
+</div>
+
+**📊 Business Intelligence**
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Power Query](https://img.shields.io/badge/Power_Query-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Data Modeling](https://img.shields.io/badge/Data_Modeling-F2C811?style=for-the-badge)
+![Star Schema](https://img.shields.io/badge/Star_Schema-F2C811?style=for-the-badge)
+
+**📑 Spreadsheets**
+
 ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![DAX](https://img.shields.io/badge/DAX-0f2027?style=for-the-badge)
-![Power Query](https://img.shields.io/badge/Power_Query-2c5364?style=for-the-badge)
+![Pivot Tables](https://img.shields.io/badge/Pivot_Tables-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Power Pivot](https://img.shields.io/badge/Power_Pivot-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Advanced Functions](https://img.shields.io/badge/Advanced_Functions-217346?style=for-the-badge)
+![Slicers](https://img.shields.io/badge/Slicers-217346?style=for-the-badge)
+
+**🗄️ Data**
+
+![SQL (PostgreSQL)](https://img.shields.io/badge/SQL_(PostgreSQL)-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![ETL](https://img.shields.io/badge/ETL-4169E1?style=for-the-badge)
+![Data Cleaning](https://img.shields.io/badge/Data_Cleaning-4169E1?style=for-the-badge)
+![Normalization](https://img.shields.io/badge/Normalization-4169E1?style=for-the-badge)
+![Statistics](https://img.shields.io/badge/Statistics-4169E1?style=for-the-badge)
+
+**🎯 Focus**
+
+![Data Analysis](https://img.shields.io/badge/Data_Analysis-2C5364?style=for-the-badge)
+![Data Visualization](https://img.shields.io/badge/Data_Visualization-2C5364?style=for-the-badge)
+![Reporting & Insights](https://img.shields.io/badge/Reporting_%26_Insights-2C5364?style=for-the-badge)
 
 ## 📊 Featured projects
 
-| Project | Tool | What it shows |
-|---|---|---|
-| [Adidas Sales & Customer Insights](https://github.com/Asmaa-zaher/adidas-sales-customer-insights-powerbi) | Power BI | 7M EGP revenue, 4M EGP profit, 214K+ orders; customer demographics and Franchise vs Retail performance |
-| [Superstore Sales & Performance](https://github.com/Asmaa-zaher/superstore-sales-performance-powerbi) | Power BI | $2.30M sales, $286.40K profit, 9,994 orders by shipping mode, region and category |
-| [Marketing Analytics](https://github.com/Asmaa-zaher/marketing-analytics-powerbi) | Power BI | Marketing spend and regional performance |
-| [IMDb Movie Analytics](https://github.com/Asmaa-zaher/imdb-movie-analytics-powerbi) | Power BI | Movie trends, ratings and viewership across decades and classifications |
-| [Bank Customer Churn Analysis](https://github.com/Asmaa-zaher/bank-customer-churn-analysis-excel) | Excel | Churn rates, spending patterns, activity levels and retention drivers |
-| [HR & Salary Analytics](https://github.com/Asmaa-zaher/hr-salary-analytics-excel) | Excel | 1.31M total salary; salary distribution, performance and experience by location |
-| [Sales & Shipping Analytics](https://github.com/Asmaa-zaher/sales-shipping-analytics-excel) | Excel | Sales, order quantity, shipping cost, profit margin and regional sales |
+<div align="center">
+
+<a href="https://github.com/Asmaa-zaher/adidas-sales-customer-insights-powerbi"><img src="https://opengraph.githubassets.com/1/Asmaa-zaher/adidas-sales-customer-insights-powerbi" width="49%" alt="Adidas Sales and Customer Insights, Power BI"></a>
+<a href="https://github.com/Asmaa-zaher/superstore-sales-performance-powerbi"><img src="https://opengraph.githubassets.com/1/Asmaa-zaher/superstore-sales-performance-powerbi" width="49%" alt="Superstore Sales and Performance, Power BI"></a>
+<a href="https://github.com/Asmaa-zaher/marketing-analytics-powerbi"><img src="https://opengraph.githubassets.com/1/Asmaa-zaher/marketing-analytics-powerbi" width="49%" alt="Marketing Analytics, Power BI"></a>
+<a href="https://github.com/Asmaa-zaher/imdb-movie-analytics-powerbi"><img src="https://opengraph.githubassets.com/1/Asmaa-zaher/imdb-movie-analytics-powerbi" width="49%" alt="IMDb Movie Analytics, Power BI"></a>
+<a href="https://github.com/Asmaa-zaher/bank-customer-churn-analysis-excel"><img src="https://opengraph.githubassets.com/1/Asmaa-zaher/bank-customer-churn-analysis-excel" width="49%" alt="Bank Customer Churn Analysis, Excel"></a>
+<a href="https://github.com/Asmaa-zaher/hr-salary-analytics-excel"><img src="https://opengraph.githubassets.com/1/Asmaa-zaher/hr-salary-analytics-excel" width="49%" alt="HR and Salary Analytics, Excel"></a>
+<a href="https://github.com/Asmaa-zaher/sales-shipping-analytics-excel"><img src="https://opengraph.githubassets.com/1/Asmaa-zaher/sales-shipping-analytics-excel" width="49%" alt="Sales and Shipping Analytics, Excel"></a>
+
+</div>
+
+### 📈 Contribution activity
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Asmaa-zaher&theme=github_dark" width="100%" alt="Asmaa Zaher's GitHub contribution chart">
+
+</div>
 
 ## 🎓 Certification
 
@@ -49,7 +82,15 @@ Arabic (native) · English (very good)
 
 ## 📫 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Asmaa_Zaher-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/asmaa-zaher-6381b0256)
-[![Portfolio](https://img.shields.io/badge/Portfolio-asmaa--proflio-2c5364?style=for-the-badge)](https://www.portofly.com/en/asmaa-proflio)
+<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f2c811,50:2c5364,100:0f2027&height=100&section=footer" width="100%" alt="" />
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=2C5364&center=true&vCenter=true&width=560&lines=Let%27s+turn+data+into+decisions+together;Connect+with+me+on+LinkedIn;Or+explore+my+full+portfolio)](https://linkedin.com/in/asmaa-zaher-6381b0256)
+
+<a href="https://linkedin.com/in/asmaa-zaher-6381b0256"><img src="https://img.shields.io/badge/LinkedIn-Asmaa_Zaher-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Asmaa Zaher on LinkedIn"></a>
+<a href="https://www.portofly.com/en/asmaa-proflio"><img src="https://img.shields.io/badge/Portfolio-Asmaa_Zaher-2C5364?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Asmaa Zaher's portfolio"></a>
+
+<img src="https://komarev.com/ghpvc/?username=Asmaa-zaher&style=for-the-badge&color=2C5364&label=PROFILE+VIEWS" alt="Profile views counter">
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f2c811,50:2c5364,100:0f2027&height=120&section=footer&animation=fadeIn" width="100%" alt="" />
